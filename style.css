@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap');
+
+body {
+  font-family: 'Comic Neue', cursive;
+  text-align: center;
+  background: linear-gradient(to bottom, #a2d4f5, #fceabb);
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 2em;
+  margin: 20px;
+  color: #ff4081;
+  text-shadow: 1px 1px #fff;
+}
+
+.menu {
+  margin: 20px;
+}
+
+button {
+  padding: 12px 24px;
+  margin: 10px;
+  font-size: 1em;
+  border: none;
+  border-radius: 10px;
+  background-color: #ffca28;
+  color: #333;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+button:hover {
+  transform: scale(1.05);
+  background-color: #ffd54f;
+}
+
+/* Layout fixo: 4 colunas × 2 linhas (8 cartas) */
+.fixed-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 12px;
+  padding: 10px;
+  margin: 0 auto;
+  max-width: 800px;
+}
+
+.card {
+  background: #fff3e0;
+  border: 3px solid #ffb74d;
+  border-radius: 12px;
+  padding: 10px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1em;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 0.3s ease, background 0.3s ease;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.card:active {
+  transform: scale(0.95);
+}
+
+.matched {
+  background: #c8e6c9;
+  border-color: #66bb6a;
+  cursor: default;
+  transform: scale(1.05);
+}
+
+/* Quadrado de cor */
+.color-box {
+  width: 110px;
+  height: 110px;
+  border-radius: 10px;
+  border: 3px solid rgba(0,0,0,0.15);
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.1);
+  margin-bottom: 8px;
+}
+
+.label-en {
+  font-size: 1.0em;
+  color: #333;
+  letter-spacing: 0.5px;
+}
+
+.label-pt {
+  font-size: 0.85em;
+  color: #555;
+  margin-top: 2px;
+  text-transform: none;
+}
+
+#congratsScreen {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5em;
+  color: #4caf50;
+  z-index: 999;
+}
+#congratsScreen button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 1em;
+  background-color: #ffca28;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .fixed-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    max-width: 100%;
+    padding: 10px;
+  }
+  .card {
+    height: 160px;
+    font-size: 0.95em;
+  }
+  .color-box {
+    width: 90px;
+    height: 90px;
+  }
+}

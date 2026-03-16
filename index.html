@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colors - Cores em inglês</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <h1>Colors - Cores em inglês!</h1>
+  <p id="subtitle">Vamos treinar as cores? Encontre os pares!</p>
+
+  <div class="menu">
+    <button onclick="startGame()">▶️ Iniciar Jogo</button>
+  </div>
+
+  <div class="grid-wrapper">
+    <div class="grid fixed-grid" id="gameGrid"></div>
+  </div>
+
+  <!-- Tela de parabéns -->
+  <div id="congratsScreen" style="display:none;">
+    <div>Parabéns! Você encontrou todos os pares! 🎉</div>
+    <button onclick="restartGame()">Jogar novamente</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
